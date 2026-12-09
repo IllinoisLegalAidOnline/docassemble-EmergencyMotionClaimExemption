@@ -66,7 +66,7 @@ code: |
   #  taxes_kickout
 
   nav.set_section('section_account')
-  set_progress(0)
+  set_progress(20)
   bank.name.first
   money_source
   #account_amount
